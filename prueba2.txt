@@ -1,1 +1,3 @@
 Hello, this is Jessica again from El Salvador
+I wrote this line from GitHub web and now I will take it to my terminal in VS Code
+Let's go!
